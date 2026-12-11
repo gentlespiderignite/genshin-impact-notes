@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.go linguist-language=Go linguist-detectable=true
+*.java linguist-language=Java linguist-detectable=true
+*.lua linguist-language=Lua linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+# c2u8-365f
